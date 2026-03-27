@@ -35,7 +35,6 @@ portfolio_test_results/
 selection_map.json
 
 # Large Assets
-*.pdf
 *.zip
 *.gz
 
